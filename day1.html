@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+       <h1>EVERYTHING ABOUT NETWORK</h1>
+        <a href="day1.html">DAY-1</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day2.html">DAY-2</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day3.html">DAY-3</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day4.html">DAY-4</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day5.html">DAY-5</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day6.html">DAY-6</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="signup.html">Sign Up</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <hr>
+      </header>
+     <body>
+        <h2>How does network work</h2>
+        <h3>Principle 1: The Need to Share Information</h3>
+        <p>The most fundamental truth is that we have information on one computer (Computer A) and we want it to be on another computer (Computer B). These computers are not in the same room.</p>
+        <p>How do we solve this? The simplest, most primitive way is to physically carry the information (e.g., on a USB stick). This works, but it's slow and doesn't scale. We need a direct, electronic connection.</p>
+        <p>So, we run a cable (like an ethernet cable or a fiber optic line) between Computer A and Computer B. We can now send electrical signals or pulses of light down this cable. We can agree on a simple code: a high-voltage signal means "1," and a low-voltage signal means "0."</p>
+        <p>We have just created the most basic form of a network: a direct link. We can now send bits (1s and 0s) between two computers</p>
+
+        <h3>Principle 2: The Problem of Scale</h3>
+        <p>This works for two computers. But what if we have three computers (A, B, and C) and they all need to talk to each other? We would need a cable from A to B, from B to C, and from A to C. For four computers, we'd need six cables. For 100 computers, we'd need 4,950 cables.</p>
+        <p>This is a failure of scale. Connecting every machine to every other machine directly is physically impossible.</p>
+        <p>The logical solution is to have a central device. Every computer connects to this one central point (let's call it a Switch). When Computer A wants to talk to Computer C, it sends the message to the switch, and the switch forwards it only to Computer C.</p>
+        <p>We have just invented a Local Network. A group of computers in close proximity (like an office or a home) can now communicate efficiently.</p>
+        <h3>Principle 3: The Problem of Connecting Networks</h3>
+        <p>Now, our office has a local network. Another office across town also has its own local network. How does a computer on our network talk to a computer on their network?</p>
+        <p>We face the same scaling problem. We can't run a wire from every computer in our office to every computer in theirs.</p>
+        <p>VThe logical solution is to connect the networks themselves. We need a special, dedicated computer that is connected to our network and also connected to their network. Its only job is to pass messages, or "route" traffic, from one network to the other. Let's call this device a Router.</p>
+        <p>Now, if we want to connect to a third network, we just connect our router to their router. Suddenly, we can build a massive, sprawling web by connecting networks to other networks.This is the fundamental truth of the Internet. The **Internet is a "network of networks."** It is not one giant cloud; it is millions of private and public local networks all connected by these special routing devices.</p>
+        <h3>Principle 4: The Problem of Finding Anyone (Addressing)</h3>
+        <p>We have built a global web of interconnected networks. If I'm on my computer in my office, how do I send a message to a specific server in another country? There are millions of computers. I need a unique address for every single device.</p>
+        <p>This gives rise to the need for a universal addressing system. Just like the postal service needs a unique street address for every house in the world, our network of networks needs a unique address for every connected device.</p>
+        <p>This is the reason the IP Address (Internet Protocol Address) exists. It's a unique label (e.g., 142.250.184.142) assigned to each device. When a router sees a message, it looks at the destination IP address and says, "Based on this address, I don't need to send it to the network on my left; I need to send it to the network on my right to get it one step closer to its final destination." Routers don't know the full path; they just know the next best "hop" to send the message on.</p>
+        <h3>Principle 5: The Problem of Reliability and Fairness</h3>
+        <p>If I want to send a large file, like a 1-hour video, it is a huge stream of data. If I try to send it all at once:</p>
+        <ol>
+            <li><p>I would completely monopolize the connection, and no one else could send anything until my video was done.</p></li>
+            <li><p>If even a single bit of information gets corrupted during the transfer, the entire file is ruined, and I have to start over from the beginning.</p></li>
+        </ol>
+        <p>This is inefficient and unreliable. The logical solution is to break the large file into many thousands of small, numbered pieces. Let's call them Packets.</p>
+        <p>Each packet is like a tiny envelope. It contains:</p>
+        <ul>
+            <li><p>A small piece of the data (a "payload").</p></li>
+            <li><p>The destination IP address (where it's going).</p></li>
+            <li><p>The sender's IP address (so they can reply).</p></li>
+            <li><p>A number, so the receiving computer knows how to reassemble them in the correct order ("Packet 1 of 5,000," "Packet 2 of 5,000," etc.).</p></li>
+        </ul>
+        <p>These packets can travel independently across the internet, sometimes even taking different routes. The receiving computer gathers all the packets, checks if any are missing (and requests them again if they are), and reassembles them in the correct order to recreate the original file.</p>
+        <hr>
+        <h3>Summary from First Principles</h3>
+        <p>So, the internet isn't magic. It's a series of logical solutions to a series of fundamental problems:</p>
+        <ol>
+            <li><p>Problem: Share data between two computers. Solution: A direct physical link.</p></li>
+            <li><p>Problem: Connect many computers efficiently. Solution: A local network with a central switch.</p></li>
+            <li><p>Problem: Connect many networks efficiently. Solution: An internetwork connected by routers.</p></li>
+            <li><p>Problem: Find a specific computer in this massive web. Solution: A universal IP Address for every device.</p></li>
+            <li><p>Problem: Send data reliably and fairly without errors. Solution: A set of rules (TCP/IP) to break data into small, addressed packets that can be reassembled.</p></li>
+            </ol>
+            <h3>IP Address</h3>
+            <p>An IPv4 (Internet Protocol version 4) address is the classic IP address format everyone is used to seeing.</p>
+            <ul>
+                <li><p>Structure: It's a 32-bit number. To make it readable for humans, we divide it into four 8-bit sections, and write each section as a decimal number from 0 to 255.</p>
+                    <ul>
+                        <li>
+                            Example: 172.217.16.142 (one of Google's addresses)
+                        </li>
+                    </ul>
+                </li>
+                <li><p>The Big Problem (The Why): A 32-bit number means there's a hard limit on the total number of possible addresses: 2^32, which is about 4.3 billion.</p></li>
+            </ul>
+        <p>When the internet was designed, 4.3 billion seemed like an infinite number. But with the explosion of laptops, phones, servers, smart watches, and even smart refrigerators, we quickly realized we would run out. This scarcity is the single most important reason we have public and private IPs.</p>
+        <h3>Public IP address</h3>
+        <p>A Public IP address is your global, unique address on the internet.</p>
+        <ul>
+            <li><p>Analogy: The company's main, public phone number.</p></li>
+            <li><p>Uniqueness: It must be globally unique. No two devices on the internet can have the same public IP address at the same time.</p></li>
+            <li><p>Purpose: To be reachable from anywhere in the world. This is the address that web servers, email servers, and any other public service use.</p></li>
+            <li><p>Assignment: It is assigned to you by your Internet Service Provider (ISP) (Comcast, AT&T, etc.). You don't control it; you lease it from them.</p></li>
+            <li><p>Who has one? Your home router has one. The server hosting google.com has one. The server hosting Netflix has one.</p></li>
+        </ul>
+        <p>
+            When you go to a site like whatismyip.com, it shows you the Public IP address of your router. From the internet's perspective, your entire home network looks like a single device with that one public address.
+        </p>
+        <h3>Private IP Address</h3>
+        <p>A Private IP address is a local address used only within your own private network (e.g., your home Wi-Fi, your office network).</p>
+        <uL>
+            <li><p>Analogy: The employee's private, 4-digit extension number.</p></li>
+            <li><p>Uniqueness: It only needs to be unique on your local network. My laptop can have the address 192.168.1.100 on my home Wi-Fi, and your laptop can have the exact same address on your home Wi-Fi. They don't conflict because they are in separate, private networks.</p></li>
+
+            <li><p>Purpose: To allow devices on the same local network to communicate with each other without needing a globally unique address for each one. Your laptop talks to your printer using private IPs. Your phone streams to your Chromecast using private IPs</p></li>
+            <li><p>Assignment: It is assigned to your devices by your own router.</p></li>
+            <li><p>Reserved Ranges: The internet authorities have reserved specific ranges of addresses just for this purpose. If you see an IP address starting with one of these, you know it's a private address:</p>
+            <ul>
+                <li><p>10.0.0.0 to 10.255.255.255 (Used by large corporations)</p></li>
+                <li><p>172.16.0.0 to 172.31.255.255 (Used by medium-sized networks)</p></li>
+                <li><p>192.168.0.0 to 192.168.255.255 (Most common for home networks)</p></li>
+               
+            </ul>
+            </li>
+
+        </uL>
+        <h3>MAC Address</h3>
+        <p>A MAC (Media Access Control) Address is a unique, permanent serial number burned into every network-capable piece of hardware (your laptop's Wi-Fi card, your phone, your smart TV, the network port on your desktop).</p>
+        <p>To track you, if you get offline and someone get the ip, they will get your message.</p>
+        <p>A MAC address is a 48-bit number. To make it readable for humans, it's typically written as 12 hexadecimal digits.</p>
+        <p>The most common ways you'll see it displayed are:</p>
+        <ol>
+            <li><p>1. Colon-Separated (Most Common):<br>
+            3C:22:FB:A3:B4:C5</p></li>
+            <li><p>2. Hyphen-Separated (Common on Windows):<br>
+             3C-22-FB-A3-B4-C5</p></li>
+            <li><p>
+                3. Period-Separated (Used by Cisco and other network gear):<bR>3c22.fba3.b4c5
+            </p></li>
+            <li><p>4.No Separators (Less common, seen in some software):<br>
+              3C22FBA3B4C5</p></li>
+        </ol>
+        <h3>Port Number</h3>
+        <p>Port numbers are numerical identifiers (0-65535) in computer networking that identify specific applications or services on a device. They work with IP addresses to direct network traffic to the correct service on a machine, with common ports assigned to standard applications like HTTP (port 80) and HTTPS (port 443).</p>
+        <p>A port number is a 16-bit unsigned integer.</p>
+        <p>Let's break that down:</p>
+        <uL>
+            <li><p>16-bit: This means the number is stored using 16 binary digits (1s and 0s).</p></li>
+            <li><P>Unsigned: This means it cannot be negative. The values are all positive.</P></li>
+        </uL>
+        <p>Because it's a 16-bit number, the total number of possible ports is 2^16, which equals 65,536.</p>
+        <h3>DNS(Domain Name System)</h3>
+        <p>DNS is the global, distributed system that translates the human-friendly domain names into the computer-friendly IP addresses. Without it, you'd have to memorize hundreds of IP addresses to browse the web.</p>
+        <h4>Step 1: Checking the Local Cache (Do I already know this?)</h4>
+        <p>Before your computer does any work, it checks if it already has the answer. Speed is everything. It checks in this order:</p>
+        <ol><li><p>Browser Cache: The browser itself keeps a short-term memory of recently visited websites. If you were just at google.com five minutes ago, the answer is probably here.</p></li>
+        <li><p>Operating System (OS) Cache: If the browser doesn't have it, your OS (Windows, macOS, Linux) also has a cache.</p></li>
+        <li><p>Router Cache: Some routers also maintain their own DNS cache.</p></li></ol>
+        <p>If the IP address is found in any of these caches, the process stops here, and your browser immediately connects to the IP address. This is why websites you visit often load so quickly.</p>
+        <h4>Step 2: The Recursive Resolver (Asking for Help)</h4>
+        <p>If the answer isn't in any local cache, your computer needs to ask for help. It sends a query to its configured Recursive DNS Resolver.</p>
+        <ul>
+            <li><p>Who is this? This is usually a server run by your ISP. Alternatively, you might use a public one like Google's (8.8.8.8) or Cloudflare's (1.1.1.1).</p></li>
+            <li><p>What does "Recursive" mean? It means this server promises to do all the hard work to find the final answer on your behalf. It will "recurse" through the internet's DNS hierarchy until it finds what you're looking for.</p></li>
+        </ul>
+        <h4>Step 3:The Hierarchical Search (The Global Phonebook)</h4>
+        <p>The Recursive Resolver doesn't know every IP address in the world. Instead, it knows how to navigate the global DNS system, which is a giant, hierarchical tree. It starts from the top and works its way down.</p>
+        <h4>Step 4: The Final Connection</h4>
+        <p>Now, finally, your browser has the IP address it needs. It can now open a direct connection to 142.250.72.206 on port 443 (for HTTPS) and say, "Please send me the webpage for www.google.com."</p>
+        <footer>
+            <hr>
+            <p>© 2024 EVERYTHING ABOUT NETWORK</p>
+        </footer>
+     </body>
+   
+</body>
+</html>

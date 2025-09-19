@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML Media</title>
+</head>
+<body>
+  <h1>HTML MEDIA</h1>
+ 
+     
+        <a href="day1.html">DAY-1</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day2.html">DAY-2</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day3.html">DAY-3</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day4.html">DAY-4</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day5.html">DAY-5</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day6.html">DAY-6</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="signup.html">Sign Up</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+       <hr>
+       <h1>Media Tags in HTML: <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code></h1>
+
+    <hr>
+
+    <h2>What is Media in HTML?</h2>
+    <p>HTML provides built-in support for adding media content such as <strong>audio</strong> and <strong>video</strong> files directly into web pages using the <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> tags.</p>
+
+    <h2>Why Use Media Tags?</h2>
+    <ul>
+        <li>To add background music, podcasts, or sound effects.</li>
+        <li>To embed video tutorials, product demos, or promotional videos.</li>
+        <li>To provide multimedia learning content on educational websites.</li>
+    </ul>
+
+    <hr>
+
+    <h2>The <code>&lt;audio&gt;</code> Tag</h2>
+    <p>The <code>&lt;audio&gt;</code> tag is used to play sound files like MP3, WAV, or OGG.</p>
+
+    <h3>Basic Syntax:</h3>
+    <pre><code>&lt;audio controls&gt;
+    &lt;source src="audiofile.mp3" type="audio/mpeg"&gt;
+    Your browser does not support the audio element.
+&lt;/audio&gt;</code></pre>
+
+    <h3>Example:</h3>
+    <p>Try playing this audio file:</p>
+
+    <audio controls>
+        <source src="example-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <p><strong>Attributes:</strong></p>
+    <ul>
+        <li><code>controls</code> – shows the play/pause controls.</li>
+        <li><code>autoplay</code> – starts playing automatically.</li>
+        <li><code>loop</code> – repeats the audio automatically.</li>
+        <li><code>muted</code> – mutes the audio by default.</li>
+    </ul>
+
+    <hr>
+
+    <h2>The <code>&lt;video&gt;</code> Tag</h2>
+    <p>The <code>&lt;video&gt;</code> tag is used to play video files like MP4, WebM, or OGG.</p>
+
+    <h3>Basic Syntax:</h3>
+    <pre><code>&lt;video width="320" height="240" controls&gt;
+    &lt;source src="videofile.mp4" type="video/mp4"&gt;
+    Your browser does not support the video tag.
+&lt;/video&gt;</code></pre>
+
+    <h3>Example:</h3>
+    <p>Try playing this video file:</p>
+
+    <video width="320" height="240" controls>
+        <source src="https://www.youtube.com/embed/T94PHkuydcw" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <p><strong>Attributes:</strong></p>
+    <ul>
+        <li><code>controls</code> – shows video controls like play/pause, volume, etc.</li>
+        <li><code>autoplay</code> – starts playing automatically.</li>
+        <li><code>loop</code> – repeats the video after it ends.</li>
+        <li><code>muted</code> – mutes the video sound initially.</li>
+        <li><code>poster</code> – shows an image before the video starts.</li>
+        <li><code>width</code> and <code>height</code> – sets the size of the video player.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Fallback Message</h2>
+    <p>Always include a fallback message inside the tags in case the browser does not support the media format.</p>
+
+    <p>Example:</p>
+    <pre><code>&lt;audio controls&gt;
+    &lt;source src="song.mp3" type="audio/mpeg"&gt;
+    Your browser does not support the audio element.
+&lt;/audio&gt;</code></pre>
+
+    <hr>
+
+    <h2>Supported File Formats</h2>
+
+    <h3>Audio Formats:</h3>
+    <ul>
+        <li>MP3 (<code>audio/mpeg</code>)</li>
+        <li>WAV (<code>audio/wav</code>)</li>
+        <li>OGG (<code>audio/ogg</code>)</li>
+    </ul>
+
+    <h3>Video Formats:</h3>
+    <ul>
+        <li>MP4 (<code>video/mp4</code>) – Most widely supported</li>
+        <li>WebM (<code>video/webm</code>)</li>
+        <li>OGG (<code>video/ogg</code>)</li>
+    </ul>
+
+    <hr>
+
+  <h3>Comparison Table</h3>
+  <table border="1" cellpadding="8">
+    <tr>
+      <th>Feature</th>
+      <th>Example 1 (&lt;source&gt; Method)</th>
+      <th>Example 2 (src Method)</th>
+    </tr>
+    <tr>
+      <td>Browser Compatibility</td>
+      <td><strong>Excellent.</strong> Multiple formats as fallbacks.</td>
+      <td><strong>Good, but not guaranteed.</strong></td>
+    </tr>
+    <tr>
+      <td>Flexibility</td>
+      <td>High. You can list many formats.</td>
+      <td>Low. Only one format.</td>
+    </tr>
+    <tr>
+      <td>Simplicity</td>
+      <td>More complex.</td>
+      <td>Very simple.</td>
+    </tr>
+    <tr>
+      <td>Fallback for Old Browsers</td>
+      <td>Excellent.</td>
+      <td>None.</td>
+    </tr>
+    <tr>
+      <td>Best Use Case</td>
+      <td>Public-facing websites.</td>
+      <td>Quick tests or internal projects.</td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <h3>Copyright Symbol</h3>
+
+  <h4>Using Entity Name:</h4>
+  <footer>
+    <p>Copyright &copy; 2024 My Awesome Website. All Rights Reserved.</p>
+  </footer>
+
+  <h4>Using Entity Number:</h4>
+  <footer>
+    <p>Copyright &#169; 2024 My Awesome Website. All Rights Reserved.</p>
+  </footer>
+
+  <h3>Other Common Symbol Entities</h3>
+  <table border="1" cellpadding="8">
+    <tr>
+      <th>Symbol</th>
+      <th>Description</th>
+      <th>Entity Name</th>
+      <th>Entity Number</th>
+    </tr>
+    <tr><td>©</td><td>Copyright</td><td>&amp;copy;</td><td>&amp;#169;</td></tr>
+    <tr><td>®</td><td>Registered Trademark</td><td>&amp;reg;</td><td>&amp;#174;</td></tr>
+    <tr><td>™</td><td>Trademark</td><td>&amp;trade;</td><td>&amp;#8482;</td></tr>
+    <tr><td>&lt;</td><td>Less-than</td><td>&amp;lt;</td><td>&amp;#60;</td></tr>
+    <tr><td>&gt;</td><td>Greater-than</td><td>&amp;gt;</td><td>&amp;#62;</td></tr>
+    <tr><td>&amp;</td><td>Ampersand</td><td>&amp;amp;</td><td>&amp;#38;</td></tr>
+    <tr><td>"</td><td>Double Quote</td><td>&amp;quot;</td><td>&amp;#34;</td></tr>
+    <tr><td>€</td><td>Euro Sign</td><td>&amp;euro;</td><td>&amp;#8364;</td></tr>
+  </table>
+
+  <p><strong>Why do we need entities for &lt; and &gt;?</strong> Because the browser interprets &lt; and &gt; as HTML tags. To literally display &lt;p&gt;, you must write it using entities.</p>
+<h2>Conclusion</h2>
+    <p>HTML's <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> tags provide a simple and powerful way to embed media content on web pages without needing any third-party plugins.</p>
+
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Lists and Tables</title>
+   
+</head>
+<body>
+
+    <h1>HTML Lists and Tables</h1>
+    
+ 
+     
+        <a href="day1.html">DAY-1</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day2.html">DAY-2</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day3.html">DAY-3</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day4.html">DAY-4</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day5.html">DAY-5</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day6.html">DAY-6</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="signup.html">Sign Up</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <hr>
+
+
+    <!-- LISTS SECTION -->
+    <div class="section" id="lists">
+        <h2>HTML Lists</h2>
+        <p>HTML supports three types of lists:</p>
+
+        <h3>1. Ordered List (<code>&lt;ol&gt;</code>)</h3>
+        <p>An ordered list is a numbered list. It uses the <code>&lt;ol&gt;</code> tag with list items inside <code>&lt;li&gt;</code> tags.</p>
+        <p><strong>Example:</strong></p>
+        <pre>
+&lt;ol&gt;
+    &lt;li&gt;First item&lt;/li&gt;
+    &lt;li&gt;Second item&lt;/li&gt;
+    &lt;li&gt;Third item&lt;/li&gt;
+&lt;/ol&gt;
+        </pre>
+        <p><strong>Output:</strong></p>
+        <ol>
+            <li>First item</li>
+            <li>Second item</li>
+            <li>Third item</li>
+        </ol>
+
+        <h3>2. Unordered List (<code>&lt;ul&gt;</code>)</h3>
+        <p>An unordered list is a bulleted list. It uses the <code>&lt;ul&gt;</code> tag.</p>
+        <p><strong>Example:</strong></p>
+        <pre>
+&lt;ul&gt;
+    &lt;li&gt;Apple&lt;/li&gt;
+    &lt;li&gt;Banana&lt;/li&gt;
+    &lt;li&gt;Cherry&lt;/li&gt;
+&lt;/ul&gt;
+        </pre>
+        <p><strong>Output:</strong></p>
+        <ul>
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Cherry</li>
+        </ul>
+
+        <h3>3. Description List (<code>&lt;dl&gt;</code>)</h3>
+        <p>A description list is used for key-value pairs. It uses <code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code> (term), and <code>&lt;dd&gt;</code> (description).</p>
+        <p><strong>Example:</strong></p>
+        <pre>
+&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;HyperText Markup Language&lt;/dd&gt;
+
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Cascading Style Sheets&lt;/dd&gt;
+&lt;/dl&gt;
+        </pre>
+        <p><strong>Output:</strong></p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language</dd>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets</dd>
+        </dl>
+    </div>
+
+    <!-- TABLES SECTION -->
+    <div class="section" id="tables">
+        <h2>HTML Tables</h2>
+        <p>Tables are used to display data in rows and columns. Basic table tags include:</p>
+        <ul>
+            <li><code>&lt;table&gt;</code> - Creates the table</li>
+            <li><code>&lt;tr&gt;</code> - Table row</li>
+            <li><code>&lt;th&gt;</code> - Table header cell</li>
+            <li><code>&lt;td&gt;</code> - Table data cell</li>
+        </ul>
+
+        <h3>Basic Table Example</h3>
+        <pre>
+&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Alice&lt;/td&gt;
+        &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Bob&lt;/td&gt;
+        &lt;td&gt;30&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+        </pre>
+        <p><strong>Output:</strong></p>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Alice</td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>30</td>
+            </tr>
+        </table>
+
+        <h3>Table with Merged Cells</h3>
+        <p>You can merge cells using <code>rowspan</code> and <code>colspan</code>.</p>
+        <pre>
+&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th rowspan="2"&gt;Name&lt;/th&gt;
+        &lt;th colspan="2"&gt;Marks&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Math&lt;/th&gt;
+        &lt;th&gt;Science&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Alice&lt;/td&gt;
+        &lt;td&gt;90&lt;/td&gt;
+        &lt;td&gt;85&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+        </pre>
+        <p><strong>Output:</strong></p>
+        <table>
+            <tr>
+                <th rowspan="2">Name</th>
+                <th colspan="2">Marks</th>
+            </tr>
+            <tr>
+                <th>Math</th>
+                <th>Science</th>
+            </tr>
+            <tr>
+                <td>Alice</td>
+                <td>90</td>
+                <td>85</td>
+            </tr>
+        </table>
+    </div>
+
+    <footer>
+        <hr>
+            <p>© 2024 EVERYTHING ABOUT list and table</p>
+    </footer>
+
+</body>
+</html>

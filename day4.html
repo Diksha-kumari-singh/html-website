@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Day03 - File Paths & Boilerplate</title>
+</head>
+<body>
+
+  <header id="main-header">
+    <h1>File Paths and Boilerplate</h1>
+
+    <p><strong>Topic:</strong> File Path System, Boilerplate, Semantic HTML</p>
+    
+        <a href="day1.html">DAY-1</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day2.html">DAY-2</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day3.html">DAY-3</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day4.html">DAY-4</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day5.html">DAY-5</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="day6.html">DAY-6</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="signup.html">Sign Up</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <hr>
+    
+  </header>
+
+  <main>
+
+    <section id="file-path-system">
+      <h2>File Path System</h2>
+
+      <h3>Step 1: The First Principle (The Fundamental Truth)</h3>
+      <p>
+        The most fundamental truth is this:
+        <strong>A website is not one single file.</strong> It’s a collection of files like HTML, CSS, images, and scripts organized into folders.
+      </p>
+
+      <h3>Step 2: The Core Problem</h3>
+      <p>
+        If <code>index.html</code> wants to display <code>logo.png</code>, how does the browser know where to find it?
+        <span class="highlight">Answer: Through file paths.</span>
+      </p>
+
+      <h4>A Relative File Paths</h4>
+      <p>Relative paths point to files from the current file’s location.</p>
+
+      <pre><code>
+my-website/
+├── index.html
+├── about.html
+├── images/
+│   └── logo.png
+└── pages/
+    └── contact.html
+      </code></pre>
+
+      <h5>Scenario 1: Same Folder</h5>
+      <pre><code>&lt;a href="about.html"&gt;About Us&lt;/a&gt;</code></pre>
+
+      <h5>Scenario 2: Subfolder (Going Down)</h5>
+      <pre><code>&lt;img src="images/logo.png" alt="Logo"&gt;</code></pre>
+
+      <h5>Scenario 3: Parent Folder (Going Up)</h5>
+      <pre><code>&lt;img src="../images/logo.png" alt="Logo"&gt;</code></pre>
+
+      <h4>B) Absolute File Paths</h4>
+      <p>Use only for external resources like:</p>
+      <pre><code>&lt;img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Html5_logo_and_wordmark.svg"&gt;</code></pre>
+
+      <h4>Why Not Use Computer File Paths?</h4>
+      <p>
+        Paths like <code>C:/Users/Arjun/Desktop/images/logo.png</code> only work on your own computer — they break online.
+      </p>
+    </section>
+
+    <section id="absolute-paths">
+      <h3>Absolute Path in Windows</h3>
+      <p><code>C:\Users\JohnDoe\Documents\report.docx</code></p>
+
+      <h3>Absolute Path in macOS/Linux</h3>
+      <p><code>/Users/johndoe/Documents/report.docx</code></p>
+
+      <table border="1">
+        <tr>
+          <th>Feature</th>
+          <th>Windows</th>
+          <th>macOS / Linux</th>
+        </tr>
+        <tr>
+          <td>Root</td>
+          <td>Drive Letter (e.g., C:\)</td>
+          <td>Forward Slash (/)</td>
+        </tr>
+        <tr>
+          <td>Separator</td>
+          <td>\</td>
+          <td>/</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="boilerplate">
+      <h2>HTML Boilerplate</h2>
+
+      <pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+      </code></pre>
+
+      <p>Each line in the boilerplate serves a purpose — from document type declaration to viewport settings.</p>
+    </section>
+
+    <section id="quirks-mode">
+      <h3>Why Websites Work Without Boilerplate</h3>
+      <p>Browsers are forgiving. They guess missing tags and still render pages. But:</p>
+      <ul>
+        <li>Pages enter <strong>quirks mode</strong></li>
+        <li>Encoding issues may occur</li>
+        <li>Mobile rendering will be broken</li>
+        <li>Bad SEO and accessibility</li>
+      </ul>
+    </section>
+
+    <section id="multi-page-structure">
+      <h2>Multi-page Website Structure</h2>
+      <p>A real website has multiple pages connected via links.</p>
+
+      <pre><code>
+&lt;nav&gt;
+  &lt;a href="index.html"&gt;Home&lt;/a&gt;
+  &lt;a href="about.html"&gt;About&lt;/a&gt;
+  &lt;a href="pages/contact.html"&gt;Contact&lt;/a&gt;
+&lt;/nav&gt;
+      </code></pre>
+    </section>
+
+    <section id="div-class-id">
+      <h2>&lt;div&gt;, class, id</h2>
+
+      <h3>The &lt;div&gt; Element</h3>
+      <p>Use <code>&lt;div&gt;</code> to group multiple elements.</p>
+
+      <pre><code>
+&lt;div&gt;
+  &lt;img src="avatar.png"&gt;
+  &lt;h2&gt;Arjun Kumar&lt;/h2&gt;
+  &lt;p&gt;Loves to code and teach HTML.&lt;/p&gt;
+&lt;/div&gt;
+      </code></pre>
+
+      <h3>Using class and id</h3>
+      <pre><code>
+&lt;div id="main-header"&gt;...&lt;/div&gt;
+&lt;div id="featured" class="profile-card"&gt;...&lt;/div&gt;
+&lt;div class="profile-card"&gt;...&lt;/div&gt;
+      </code></pre>
+    </section>
+
+    <section id="span-tag">
+      <h2>&lt;span&gt; — Inline Highlighter</h2>
+      <p>
+        Example:
+        <code>&lt;p&gt;This is very &lt;span class="highlight"&gt;important&lt;/span&gt; info.&lt;/p&gt;</code>
+      </p>
+      <p>The <code>&lt;span&gt;</code> tag lets you style inline content without breaking the line.</p>
+    </section>
+
+    <section id="semantic-tags">
+      <h2>Semantic Tags Overview</h2>
+      <ul>
+        <li><strong>&lt;header&gt;</strong>: For top content like logo and nav.</li>
+        <li><strong>&lt;footer&gt;</strong>: Bottom of the page, with copyrights or links.</li>
+        <li><strong>&lt;main&gt;</strong>: Main content unique to that page.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 HTML Course | Made with pure HTML</p>
+  </footer>
+
+</body>
+</html>
